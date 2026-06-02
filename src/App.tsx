@@ -4,16 +4,17 @@ import './App.css'
 const navItems = ['About', 'Skills', 'Projects', 'Experience', 'Contact']
 
 const skills = [
-  'React',
+  'Java / Spring',
   'TypeScript',
-  'Tailwind CSS',
-  'Node.js',
-  'Python',
-  'Automation',
-  'Home Assistant',
-  'GitHub Actions',
-  'Cloud',
-  'APIs',
+  'React',
+  'Cloud: Azure, GKE',
+  'Kafka & Event-Driven',
+  'PostgreSQL, MongoDB',
+  'Kubernetes / Helm',
+  'GitLab CI/CD',
+  'Microservices',
+  'Team Leadership',
+  'Agile / Scrumban',
 ]
 
 type GithubRepo = {
@@ -37,18 +38,32 @@ const githubProfileUrl = `https://github.com/${githubUsername}`
 
 const experience = [
   {
-    role: 'Builder & Technologist',
-    company: 'Independent',
-    dates: 'Now',
+    role: 'Engineering Manager',
+    company: 'LaRedoute, Leiria',
+    dates: '2022 – Present',
     summary:
-      'Creating practical software, automation, and personal systems that turn ideas into usable products.',
+      'Lead Order team (4 engineers) delivering product-focused enhancements for core e-commerce operations. Led OMS modernization migrating 10M+ objects from MongoDB to PostgreSQL with zero data loss, building AI-assisted validation tools that enabled 100% data validation — a company first. Managed 2 teams (~10 people) through Azure/AKS migration, standardizing infrastructure and CI/CD practices. Promoted internal engineer to EM role through coaching. Transformed Engineering Logistics from no task management to Scrumban workflow.',
   },
   {
-    role: 'Portfolio Foundation',
-    company: 'goncalovenceslau.pt',
-    dates: '2026',
+    role: 'Tech Lead / Tech PM',
+    company: 'LaRedoute, Leiria',
+    dates: '2019 – 2022',
     summary:
-      'Launching a clean internet-facing presence for projects, experiments, and professional context.',
+      'Led TMS (Transport Management System) greenfield project from architecture to multi-country rollout. Built cloud-native system with 5–8 developers using GKE, Kafka, and Spring microservices. Delivered Spain go-live in 9 months with progressive rollout through 2021. Established architecture that became the company blueprint for all subsequent system builds. Maintained full team capacity through COVID-19 when others faced reductions.',
+  },
+  {
+    role: 'Software Developer',
+    company: 'La Redoute / KCS iT, Leiria',
+    dates: '2017 – 2019',
+    summary:
+      'Started as IT consultant, converted to permanent hire. Modernized legacy systems (COBOL, AS400) to Java/Spring stack. Developed backend services for e-commerce platform using Spring Framework and PostgreSQL. Participated in solution design, development, and production follow-up.',
+  },
+  {
+    role: 'Software Developer',
+    company: 'La Redoute / KCS iT, Leiria',
+    dates: '2013 – 2017',
+    summary:
+      'Progressed from intern to team lead managing 5 developers over 4 years. Built web applications using C#/.NET, ASP.Net MVC, and MS SQL Server. Led a 5-person team with responsibilities in stakeholder management and product delivery.',
   },
 ]
 
@@ -147,6 +162,13 @@ function App() {
                 href="mailto:hello@goncalovenceslau.pt"
               >
                 Contact me
+              </a>
+              <a
+                className="rounded-full border border-cyan-300/30 px-6 py-3 text-center font-semibold text-cyan-200 transition hover:border-cyan-300/80 hover:text-cyan-100"
+                download
+                href="/cv.pdf"
+              >
+                Download CV
               </a>
             </div>
           </div>
@@ -288,7 +310,7 @@ function App() {
           )}
         </Section>
 
-        <Section id="experience" kicker="Experience" title="A timeline you can expand as the story grows.">
+        <Section id="experience" kicker="Experience" title="13 years building software. 7+ years leading teams.">
           <div className="space-y-5">
             {experience.map((item) => (
               <article className="rounded-3xl border border-white/10 bg-slate-900/70 p-6" key={item.role}>
