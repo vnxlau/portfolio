@@ -35,42 +35,20 @@ const envGithubUsername =
 const githubUsername = envGithubUsername || 'vnxlau'
 const githubProfileUrl = `https://github.com/${githubUsername}`
 
-const rolesPlayed = [
-  { title: 'Engineering Manager', icon: '🏗️' },
-  { title: 'Head of Engineering', icon: '🧭' },
-  { title: 'Tech Lead', icon: '⚡' },
-  { title: 'Platform Architect', icon: '🔧' },
-  { title: 'Delivery Lead', icon: '🚀' },
-]
-
 const experience = [
-  {
-    role: 'Engineering Manager',
-    company: 'Multiple Companies',
-    dates: '2018 – Present',
-    summary:
-      'Led cross-functional engineering teams through Kubernetes standardisation, Azure cloud migration, and OMS platform modernisation. Improved delivery predictability with structured workflow and WIP discipline.',
-  },
-  {
-    role: 'Head of Engineering',
-    company: 'Scale-up',
-    dates: '2021 – 2023',
-    summary:
-      'Owned the full engineering function — hiring, architecture, roadmap, and stakeholder alignment. Built and scaled teams from 4 to 18 engineers while maintaining velocity and reducing technical debt.',
-  },
-  {
-    role: 'Tech Lead',
-    company: 'Product Companies',
-    dates: '2015 – 2018',
-    summary:
-      'Drove architecture decisions and hands-on delivery across greenfield platforms and legacy migrations. Mentored engineers and established engineering practices that outlasted individual projects.',
-  },
   {
     role: 'Builder & Technologist',
     company: 'Independent',
     dates: 'Now',
     summary:
       'Creating practical software, automation, and personal systems that turn ideas into usable products.',
+  },
+  {
+    role: 'Portfolio Foundation',
+    company: 'goncalovenceslau.pt',
+    dates: '2026',
+    summary:
+      'Launching a clean internet-facing presence for projects, experiments, and professional context.',
   },
 ]
 
@@ -310,18 +288,7 @@ function App() {
           )}
         </Section>
 
-        <Section id="experience" kicker="Experience" title="Engineering leader, team builder, and delivery driver.">
-          <div className="mb-8 flex flex-wrap gap-3">
-            {rolesPlayed.map((r) => (
-              <div
-                className="flex items-center gap-2 rounded-full border border-cyan-300/20 bg-cyan-300/10 px-4 py-2 text-sm font-medium text-cyan-100"
-                key={r.title}
-              >
-                <span>{r.icon}</span>
-                <span>{r.title}</span>
-              </div>
-            ))}
-          </div>
+        <Section id="experience" kicker="Experience" title="A timeline you can expand as the story grows.">
           <div className="space-y-5">
             {experience.map((item) => (
               <article className="rounded-3xl border border-white/10 bg-slate-900/70 p-6" key={item.role}>
