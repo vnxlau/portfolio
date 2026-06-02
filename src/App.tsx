@@ -336,16 +336,14 @@ function App() {
             <div className="mt-8 flex flex-col gap-4 sm:flex-row">
               <a
                 className="rounded-full bg-white px-6 py-3 text-center font-semibold text-slate-950 transition hover:bg-cyan-100"
-                href="mailto:hello@goncalovenceslau.pt"
-              >
-                hello@goncalovenceslau.pt
+                href="mailto:goncalovenceslau@gmail.com">
+                goncalovenceslau@gmail.com
               </a>
               <a
                 className="rounded-full border border-white/15 px-6 py-3 text-center font-semibold text-white transition hover:border-cyan-300/70"
                 href={githubProfileUrl}
                 rel="noreferrer"
-                target="_blank"
-              >
+                target="_blank">
                 GitHub
               </a>
               <a
@@ -362,7 +360,7 @@ function App() {
       </main>
 
       <footer className="border-t border-white/10 px-6 py-8 text-center text-sm text-slate-500">
-        © 2026 Goncalo Venceslau. Built with React, Vite, TypeScript, and Tailwind CSS.
+        © 2026 Goncalo Venceslau. All rights reserved.
       </footer>
     </div>
   )
